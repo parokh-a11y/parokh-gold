@@ -1,0 +1,6 @@
+v2.1.9 (2026-12-17)
+- Anonymous site stats beacon (pageview + session duration)
+- KV daily aggregate (Asia/Tehran date)
+- Cron 19:00 UTC = 22:30 Tehran → Telegram ParokhSiteStatsBot
+- Secrets: SITE_STATS_BOT_TOKEN, SITE_STATS_ADMIN_CHAT_ID
+- Optional manual: POST /api/stats/report with header x-parokh-secret: ADMIN_SECRET
