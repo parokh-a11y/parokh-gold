@@ -1,0 +1,9 @@
+v3.0.1 (2026-12-26)
+- Version line starts at 3.x
+- Hero: removed forced 16:9 letterboxing (image fills, auto height)
+- Language toggle: globe icon restored
+- Home showcase: 3 cards (panel / manual / Inputs) — put panel-settings.jpg in images/
+- Gallery grid fixed 3-col with contain frames
+- videos.html refreshed (user package)
+- site-stats: longer intervals to reduce KV pressure
+- Signal EA product deferred (not on site yet)
