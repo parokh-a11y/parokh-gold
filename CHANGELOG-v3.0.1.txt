@@ -1,0 +1,5 @@
+v3.0.4 (2026-12-27)
+- Footer Support: single Support + single Videos (no double Training videos)
+- Gallery: full images (no aspect crop)
+- Purchase plan cards: Select buttons bottom-aligned
+- Chat FA greeting: درود بر شما، وقت بخیر + next line
