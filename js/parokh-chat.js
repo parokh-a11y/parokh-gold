@@ -1,4 +1,4 @@
-/* PAROKH GOLD v3.0.1 — QR load + affiliate ref */
+/* PAROKH GOLD v3.0.3 — QR load + affiliate ref */
 (function () {
   var PRICES = { "1m": 39, "6m": 119, "12m": 199 };
   var STORE_KEY = "parokh_chat_v204";

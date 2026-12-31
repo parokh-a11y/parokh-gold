@@ -9,8 +9,8 @@
     window.__parokhStatsBoot = true;
 
     var ENDPOINT = "/api/stats/beacon";
-    var HEARTBEAT_MS = 90000;
-    var MIN_SEND_MS = 2000;
+    var HEARTBEAT_MS = 180000;
+    var MIN_SEND_MS = 5000;
 
     function rid(n) {
       var s = "";

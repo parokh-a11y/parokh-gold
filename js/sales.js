@@ -1,4 +1,4 @@
-/* PAROKH GOLD v3.0.1 — affiliate ref on orders */
+/* PAROKH GOLD v3.0.3 — affiliate ref on orders */
 (function () {
   var prices = { "1m": 39, "6m": 119, "12m": 199 };
   var currentOrder = null;

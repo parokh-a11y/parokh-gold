@@ -2318,7 +2318,7 @@ main#main-content, .page-content { flex: 1 0 auto; }
 }
 
 
-/* === v3.0.1 gallery: full image, no crop === */
+/* === v3.0.3 gallery: full image, no crop === */
 .gallery-grid {
   display: grid !important;
   grid-template-columns: repeat(3, 1fr) !important;
@@ -2359,7 +2359,7 @@ main#main-content, .page-content { flex: 1 0 auto; }
   .gallery-grid { grid-template-columns: 1fr !important; }
 }
 
-/* === v3.0.1 purchase plan cards: equal button alignment === */
+/* === v3.0.3 purchase plan cards: equal button alignment === */
 .pricing-grid.lux-pricing,
 .lux-pricing {
   display: grid !important;
@@ -2400,4 +2400,81 @@ main#main-content, .page-content { flex: 1 0 auto; }
 /* chat newlines */
 .pg-chat-msg, .chat-msg, .pg-bubble, .parokh-chat-msg, #pg-chat-log .msg, .chat-log .bot, .chat-log .msg {
   white-space: pre-wrap;
+}
+
+
+/* === v3.0.3 Hero video === */
+.hero-frame {
+  position: relative;
+  overflow: hidden;
+}
+.hero-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: inherit;
+  object-fit: contain;
+  background: #0a0a0f;
+}
+.hero-poster-fallback {
+  display: none;
+  width: 100%;
+}
+.hero-frame.is-fallback .hero-video { display: none !important; }
+.hero-frame.is-fallback .hero-poster-fallback { display: block !important; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-video { display: none !important; }
+  .hero-poster-fallback { display: block !important; }
+}
+
+
+/* === v3.0.3: ONLY one hero visual (video XOR image) === */
+.hero-single .hero-frame {
+  position: relative;
+  line-height: 0;
+}
+.hero-single .hero-frame > video.hero-video {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: min(52vh, 520px) !important;
+  object-fit: contain !important;
+  border-radius: 13px;
+  background: #0a0a0a;
+  margin: 0 auto;
+}
+.hero-single .hero-frame > picture.hero-poster-fallback {
+  display: none !important;
+  width: 100% !important;
+}
+.hero-single .hero-frame.is-fallback > video.hero-video {
+  display: none !important;
+}
+.hero-single .hero-frame.is-fallback > picture.hero-poster-fallback {
+  display: block !important;
+}
+.hero-single .hero-frame.is-fallback > picture.hero-poster-fallback img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: min(52vh, 520px) !important;
+  object-fit: contain !important;
+}
+@media (max-width: 960px) {
+  .hero-single .hero-frame > video.hero-video,
+  .hero-single .hero-frame.is-fallback > picture.hero-poster-fallback img {
+    max-height: min(58vh, 480px) !important;
+  }
+}
+@media (min-width: 1400px) {
+  .hero-single .hero-frame > video.hero-video,
+  .hero-single .hero-frame.is-fallback > picture.hero-poster-fallback img {
+    max-height: min(56vh, 560px) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-single .hero-frame > video.hero-video { display: none !important; }
+  .hero-single .hero-frame > picture.hero-poster-fallback { display: block !important; }
 }

@@ -331,7 +331,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 
-/* v3.0.1 site chatbot + QR libs — load once */
+/* v3.0.3 site chatbot + QR libs — load once */
 (function(){
   if (window.__parokhChatLoading) return;
   if (document.querySelector('script[src*="parokh-chat.js"]')) return;
@@ -357,3 +357,60 @@ document.addEventListener("DOMContentLoaded", function () {
     return loadScript("js/parokh-chat.js", { defer: "true" });
   });
 })();
+
+/* Hero video XOR image — v3.0.3 */
+(function () {
+  try {
+    var v = document.getElementById("hero-video");
+    if (!v) return;
+    var frame = v.closest(".hero-frame");
+    var pic = frame ? frame.querySelector(".hero-poster-fallback") : null;
+
+    function showVideo() {
+      if (frame) frame.classList.remove("is-fallback");
+      if (pic) pic.setAttribute("hidden", "");
+      try { v.play(); } catch (e) {}
+    }
+    function showImage() {
+      if (frame) frame.classList.add("is-fallback");
+      if (pic) pic.removeAttribute("hidden");
+      try { v.pause(); } catch (e) {}
+    }
+
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      showImage();
+      return;
+    }
+
+    var settled = false;
+    function ok() {
+      if (settled) return;
+      settled = true;
+      showVideo();
+    }
+    function fail() {
+      if (settled) return;
+      settled = true;
+      showImage();
+    }
+
+    v.addEventListener("loadeddata", ok);
+    v.addEventListener("canplay", ok);
+    v.addEventListener("error", fail);
+    v.addEventListener("abort", fail);
+    if (v.querySelector("source")) {
+      v.querySelector("source").addEventListener("error", fail);
+    }
+
+    // timeout: if video never becomes ready, show image
+    setTimeout(function () {
+      if (settled) return;
+      if (v.readyState >= 2 && v.videoWidth > 0) ok();
+      else fail();
+    }, 2500);
+
+    // start load
+    try { v.load(); } catch (e) {}
+  } catch (e) {}
+})();
+

@@ -1,1 +1,1 @@
-v3.0.1 — footer videos dedupe, gallery full images, plan button align, greeting درود
+v3.0.3 — hero: only video OR image (no double visual)

@@ -1,0 +1,3 @@
+Place hero-panel.mp4 in this folder (images/hero-panel.mp4).
+Recommended: MP4 H.264, 8-10s, muted, ~1280x720, under 2MB.
+Then: npx wrangler deploy

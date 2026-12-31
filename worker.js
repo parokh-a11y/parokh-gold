@@ -197,6 +197,10 @@ export default {
     const url = new URL(request.url);
     const p = url.pathname;
 
+    // Permanent redirect contact → support
+    if (p === "/contact" || p === "/contact/" || p === "/contact.html") {
+      return Response.redirect(new URL("/support.html", url.origin).toString(), 301);
+    }
     if (p === "/api/me/status" || p === "/api/me/status/") return handleMeStatus(request, env);
     if (p === "/api/admin/login" || p === "/api/admin/login/") return handleAdminLogin(request, env);
     if (p === "/api/admin/ping" || p === "/api/admin/ping/") return handleAdminPing(request, env);
