@@ -1,1 +1,0 @@
-v3.0.3 — hero: only video OR image (no double visual)

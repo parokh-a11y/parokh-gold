@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-
-Disallow: /api/
-Disallow: /functions/
-
-Sitemap: https://parokh.ir/sitemap.xml

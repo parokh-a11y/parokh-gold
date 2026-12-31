@@ -1,8 +1,0 @@
-Hero assets
-===========
-hero-desktop.png  — desktop ≥961px (also used as og:image)
-hero-mobile.png   — mobile
-logo.png / logo-header.png — brand
-
-Optional next phase:
-hero-panel.mp4 — short muted loop for video hero (keep under ~2MB)
