@@ -1,5 +1,0 @@
-v3.0.4 (2026-12-28)
-- Fix hero showing two images stacked
-- CSS: picture fallback hidden unless is-fallback / reduced-motion
-- JS: load video, on success play; on error/timeout show single image
-- Keep images/hero-panel.mp4 path

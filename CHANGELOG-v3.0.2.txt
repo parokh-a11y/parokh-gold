@@ -1,5 +1,0 @@
-v3.0.4 (2026-12-28)
-- Hero: video-ready slot images/hero-panel.mp4 + poster fallback + reduced-motion
-- Worker: 301 /contact → /support.html
-- Stats: heartbeat 90s → 180s (less KV writes)
-- User places final MP4 at images/hero-panel.mp4 then redeploy

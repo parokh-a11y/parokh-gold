@@ -1,1 +1,0 @@
-v3.0.4 — hero video: no 2.5s force-fallback; only real error / reduced-motion
