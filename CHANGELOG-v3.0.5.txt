@@ -1,0 +1,4 @@
+v3.0.5 (2027-01-01)
+- CSS only: hero video larger and fills frame
+- object-fit: cover + object-position toward panel
+- No change to video file, HTML structure, or sales flow

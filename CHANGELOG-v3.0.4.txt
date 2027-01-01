@@ -1,0 +1,4 @@
+v3.0.5 (2026-12-31)
+- Fix hero always showing static image on slower networks
+- Removed aggressive 2.5s timeout that forced image fallback
+- Video stays default; image only on real load error or prefers-reduced-motion
